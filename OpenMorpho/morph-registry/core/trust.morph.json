@@ -1,0 +1,17 @@
+{
+    "S": "信",
+    "A": [
+        { "name": "+信任", "type": "semantic", "value": "人与人之间的信赖关系" },
+        { "name": "+伦理", "type": "value", "value": "诚实守信的伦理底色" },
+        { "name": "+人类", "type": "semantic", "value": "主体必须是人类" },
+        { "name": "+语言", "type": "grammar", "value": "涉及言说与承诺" },
+        { "name": "+共生", "type": "value", "value": "信任是共生关系的基础" }
+    ],
+    "R": [
+        { "source": "信", "target": "诚", "relation_type": "synonym", "weight": 0.9 },
+        { "source": "信", "target": "任", "relation_type": "composition", "weight": 1.0 },
+        { "source": "信", "target": "疑", "relation_type": "antonym", "weight": 0.8 },
+        { "source": "信", "target": "言", "relation_type": "composition", "weight": 0.6 },
+        { "source": "信", "target": "誓", "relation_type": "implication", "weight": 0.7 }
+    ]
+}

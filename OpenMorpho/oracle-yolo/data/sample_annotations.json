@@ -1,0 +1,17 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "sample.jpg",
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "annotations": [],
+  "categories": [
+    {
+      "id": 0,
+      "name": "oracle_char"
+    }
+  ]
+}

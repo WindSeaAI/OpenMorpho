@@ -1,0 +1,7 @@
+# YOLO config for oracle bone detection
+
+path: ../data
+train: images/train
+val: images/val
+nc: 1
+names: ["oracle_char"]

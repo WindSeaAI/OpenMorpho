@@ -1,0 +1,68 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "MorphRoot",
+    "description": "Morph Root Triplet <S, A, R> Schema",
+    "type": "object",
+    "required": ["S", "A", "R"],
+    "properties": {
+        "S": {
+            "type": "string",
+            "description": "Symbol identifier, typically a single Chinese character",
+            "minLength": 1,
+            "maxLength": 1
+        },
+        "A": {
+            "type": "array",
+            "description": "Intrinsic attribute set",
+            "items": {
+                "type": "object",
+                "required": ["name", "type"],
+                "properties": {
+                    "name": {
+                        "type": "string",
+                        "description": "Attribute name, e.g. +trust, +ethical"
+                    },
+                    "type": {
+                        "type": "string",
+                        "enum": ["semantic", "value", "grammar"],
+                        "description": "Attribute type: semantic, value, or grammar"
+                    },
+                    "value": {
+                        "type": "string",
+                        "description": "Optional attribute value"
+                    }
+                }
+            },
+            "minItems": 1
+        },
+        "R": {
+            "type": "array",
+            "description": "Relation network",
+            "items": {
+                "type": "object",
+                "required": ["source", "target", "relation_type", "weight"],
+                "properties": {
+                    "source": {
+                        "type": "string",
+                        "description": "Relation source node"
+                    },
+                    "target": {
+                        "type": "string",
+                        "description": "Relation target node"
+                    },
+                    "relation_type": {
+                        "type": "string",
+                        "enum": ["causal", "composition", "synonym", "antonym", "implication"],
+                        "description": "Relation type"
+                    },
+                    "weight": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1,
+                        "description": "Relation strength, 0-1"
+                    }
+                }
+            }
+        }
+    }
+}

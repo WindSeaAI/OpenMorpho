@@ -1,0 +1,16 @@
+{
+    "S": "仁",
+    "A": [
+        { "name": "+不可妥协", "type": "value", "value": "仁是伦理底线，不可因任何情境而撤销" },
+        { "name": "+共生", "type": "value", "value": "仁的核心是二人之间的共生关系" },
+        { "name": "+人类", "type": "semantic", "value": "仁是专属人类的伦理属性" },
+        { "name": "+情感", "type": "semantic", "value": "仁包含情感认同" },
+        { "name": "+伦理", "type": "value", "value": "仁是中华伦理体系的基石" }
+    ],
+    "R": [
+        { "source": "仁", "target": "义", "relation_type": "synonym", "weight": 0.8 },
+        { "source": "仁", "target": "爱", "relation_type": "implication", "weight": 0.9 },
+        { "source": "仁", "target": "礼", "relation_type": "composition", "weight": 0.7 },
+        { "source": "仁", "target": "不仁", "relation_type": "antonym", "weight": 1.0 }
+    ]
+}
